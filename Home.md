@@ -19,6 +19,9 @@ Welcome to the zcash miner with tromp's solver wiki!
 then chose the pool and follow their connection instruction
 
 http://zmine.io/
+
 www2.coinmine.pl/
+
 https://zec.suprnova.cc/
+
 Pool list is not complete. 
