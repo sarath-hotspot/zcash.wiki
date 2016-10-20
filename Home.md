@@ -21,5 +21,4 @@ then chose the pool and follow their connection instruction
 http://zmine.io/
 www2.coinmine.pl/
 https://zec.suprnova.cc/
-
-may some more pool I miss
+Pool list is not complete. 
