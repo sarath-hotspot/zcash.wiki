@@ -1,0 +1,25 @@
+Welcome to the zcash miner with tromp's solver wiki!
+
+
+# To start standalone miner
+
+sudo apt-get install \
+build-essential pkg-config libc6-dev m4 g++-multilib \
+autoconf libtool ncurses-dev unzip git python \
+zlib1g-dev wget bsdmainutils automake
+
+git clone https://github.com/sarath-hotspot/zcash.git zminer
+
+cd zminer/
+
+git checkout standalone-miner
+
+./zcutil/build.sh -j$(nproc)
+
+then chose the pool and follow their connection instruction
+
+http://zmine.io/
+www2.coinmine.pl/
+https://zec.suprnova.cc/
+
+may some more pool I miss
