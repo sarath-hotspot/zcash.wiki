@@ -25,3 +25,6 @@ www2.coinmine.pl/
 https://zec.suprnova.cc/
 
 Pool list is not complete. 
+
+---
+Dev's BTC address: 1PqPwYC8u2XCQxJv6qu3HwCRdQkdsqhXRS
