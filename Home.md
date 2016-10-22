@@ -28,11 +28,11 @@ Pool list is not complete.
 
 
 Update: These changes are integrated into official zcash build. 
-
+Use following command with official build to run tromp solver for mining. 
 > zcashd -daemon -equihashsolver=tromp
 
-Need not use this special build for using tromp solver for mining. 
 
+DO NOT USE THIS BUILD. 
 
 ---
 Dev's BTC address: 1PqPwYC8u2XCQxJv6qu3HwCRdQkdsqhXRS
