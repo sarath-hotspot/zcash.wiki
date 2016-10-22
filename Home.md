@@ -26,5 +26,13 @@ https://zec.suprnova.cc/
 
 Pool list is not complete. 
 
+
+Update: These changes are integrated into official zcash build. 
+
+> zcashd -daemon -equihashsolver=tromp
+
+Need not use this special build for using tromp solver for mining. 
+
+
 ---
 Dev's BTC address: 1PqPwYC8u2XCQxJv6qu3HwCRdQkdsqhXRS
